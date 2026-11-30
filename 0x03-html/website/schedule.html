@@ -25,34 +25,140 @@
 
     <main>
 
+        <!-- Course Schedule Table -->
         <section>
             <h2>Available Courses</h2>
 
             <table border="1">
-                <tr>
-                    <th>Course</th>
-                    <th>Day</th>
-                    <th>Time</th>
-                </tr>
+                <caption>
+                    Weekly Course Schedule at AR Training Center
+                </caption>
 
-                <tr>
-                    <td>HTML & CSS</td>
-                    <td>Monday</td>
-                    <td>9:00 AM</td>
-                </tr>
+                <thead>
+                    <tr>
+                        <th scope="col">Course</th>
+                        <th scope="col">Day</th>
+                        <th scope="col">Time</th>
+                    </tr>
+                </thead>
 
-                <tr>
-                    <td>JavaScript</td>
-                    <td>Wednesday</td>
-                    <td>1:00 PM</td>
-                </tr>
+                <tbody>
+                    <tr>
+                        <th scope="row">HTML &amp; CSS</th>
+                        <td>Monday</td>
+                        <td>9:00 AM</td>
+                    </tr>
 
-                <tr>
-                    <td>C++ Programming</td>
-                    <td>Friday</td>
-                    <td>10:00 AM</td>
-                </tr>
+                    <tr>
+                        <th scope="row">JavaScript</th>
+                        <td>Tuesday</td>
+                        <td>1:00 PM</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">C++ Programming</th>
+                        <td>Wednesday</td>
+                        <td>10:00 AM</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Python Basics</th>
+                        <td>Thursday</td>
+                        <td>11:00 AM</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Web Development Project</th>
+                        <td>Friday</td>
+                        <td>2:00 PM</td>
+                    </tr>
+                </tbody>
             </table>
+        </section>
+
+        <!-- Images and Figures -->
+        <section>
+            <h2>Training Center Gallery</h2>
+
+            <figure>
+                <img src="./images/classroom.jpg" alt="Students attending a web development training session" width="400">
+
+                <figcaption>
+                    Students participating in a web development training session.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="./images/computer-lab.jpg" alt="Computer laboratory with training equipment" width="400">
+
+                <figcaption>
+                    Computer laboratory used for practical programming exercises.
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- Video -->
+        <section>
+            <h2>Training Center Introduction Video</h2>
+
+            <video controls width="500">
+                <source src="./media/276047_medium.mp4" type="video/mp4">
+
+                Your browser does not support the video element.
+                <a href="./media/276047_medium.mp4">
+                    Download the video
+                </a>
+            </video>
+        </section>
+
+        <!-- Audio -->
+        <section>
+            <h2>Welcome Audio Message</h2>
+
+            <audio controls>
+                <source src="./media/soundreality-mobile-ringtone-542006.mp3" type="audio/mpeg">
+
+                Your browser does not support the audio element.
+                <a href="./media/soundreality-mobile-ringtone-542006.mp3">
+                    Download the audio file
+                </a>
+            </audio>
+        </section>
+
+        <!-- Embedded Content -->
+        <section>
+            <h2>Our Location</h2>
+
+            <iframe src="https://www.google.com/maps?q=Addis%20Ababa&output=embed" width="600" height="450"
+                title="Map showing the location of AR Training Center">
+            </iframe>
+        </section>
+
+        <!-- Blockquote -->
+        <section>
+            <h2>What Is HTML?</h2>
+
+            <blockquote cite="https://developer.mozilla.org/en-US/docs/Web/HTML">
+                <p>
+                    HTML is the standard markup language for documents designed
+                    to be displayed in a web browser.
+                </p>
+            </blockquote>
+
+            <p>
+                <cite>MDN Web Docs</cite>
+            </p>
+        </section>
+
+        <!-- Code Example -->
+        <section>
+            <h2>Sample HTML Link</h2>
+
+            <pre><code>
+&lt;a href="https://www.artrainingcenter.com"&gt;
+    Visit AR Training Center
+&lt;/a&gt;
+            </code></pre>
         </section>
 
     </main>
