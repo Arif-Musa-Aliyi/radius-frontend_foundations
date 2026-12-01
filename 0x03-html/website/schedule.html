@@ -10,22 +10,23 @@
 
 <body>
 
-    <header>
+    <a href="#main-content">Skip to main content</a>
+
+    <header id="top">
         <h1>Training Schedule</h1>
 
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="schedule.html">Schedule</a></li>
-                <li><a href="register.html">Register</a></li>
+                <li><a href="about.html">About AR Training Center</a></li>
+                <li><a href="schedule.html">View Course Schedule</a></li>
+                <li><a href="register.html">Register for a Course</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
 
-        <!-- Course Schedule Table -->
         <section>
             <h2>Available Courses</h2>
 
@@ -76,12 +77,15 @@
             </table>
         </section>
 
-        <!-- Images and Figures -->
         <section>
-            <h2>Training Center Gallery</h2>
+            <h2>
+                <span aria-hidden="true">★</span>
+                Training Center Gallery
+            </h2>
 
             <figure>
-                <img src="./images/classroom.jpg" alt="Students attending a web development training session" width="400">
+                <img src="./images/classroom.jpg" alt="Students attending a web development training session"
+                    width="400">
 
                 <figcaption>
                     Students participating in a web development training session.
@@ -97,7 +101,6 @@
             </figure>
         </section>
 
-        <!-- Video -->
         <section>
             <h2>Training Center Introduction Video</h2>
 
@@ -111,7 +114,6 @@
             </video>
         </section>
 
-        <!-- Audio -->
         <section>
             <h2>Welcome Audio Message</h2>
 
@@ -125,7 +127,6 @@
             </audio>
         </section>
 
-        <!-- Embedded Content -->
         <section>
             <h2>Our Location</h2>
 
@@ -134,14 +135,13 @@
             </iframe>
         </section>
 
-        <!-- Blockquote -->
         <section>
             <h2>What Is HTML?</h2>
 
             <blockquote cite="https://developer.mozilla.org/en-US/docs/Web/HTML">
                 <p>
-                    HTML is the standard markup language for documents designed
-                    to be displayed in a web browser.
+                    HTML is the standard markup language for documents
+                    designed to be displayed in a web browser.
                 </p>
             </blockquote>
 
@@ -150,7 +150,6 @@
             </p>
         </section>
 
-        <!-- Code Example -->
         <section>
             <h2>Sample HTML Link</h2>
 
@@ -161,10 +160,17 @@
             </code></pre>
         </section>
 
+        <!-- Decorative image -->
+        <img src="./images/decorative-line.webp" alt="">
+
     </main>
 
     <footer>
         <p>&copy; 2026 AR Training Center</p>
+
+        <p>
+            <a href="#top" aria-label="Back to top">↑</a>
+        </p>
     </footer>
 
 </body>

@@ -10,26 +10,30 @@
 
 <body>
 
-    <header>
+    <a href="#main-content">Skip to main content</a>
+
+    <header id="top">
         <h1>Course Registration</h1>
 
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="schedule.html">Schedule</a></li>
-                <li><a href="register.html">Register</a></li>
+                <li><a href="about.html">About AR Training Center</a></li>
+                <li><a href="schedule.html">View Course Schedule</a></li>
+                <li><a href="register.html">Register for a Course</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
 
-        <h2>Register for a Course</h2>
+        <h2>
+            <span aria-hidden="true">★</span>
+            Register for a Course
+        </h2>
 
         <form action="/submit" method="post">
 
-            <!-- Fieldset 1 -->
             <fieldset>
                 <legend>Personal Information</legend>
 
@@ -59,7 +63,6 @@
                 </p>
             </fieldset>
 
-            <!-- Fieldset 2 -->
             <fieldset>
                 <legend>Account Details</legend>
 
@@ -77,9 +80,7 @@
                 <p>
                     <label for="location">Training Center Location:</label><br>
                     <select id="location" name="location">
-                        <option value="" selected>
-                            Select a location
-                        </option>
+                        <option value="" selected>Select a location</option>
                         <option value="addis-ababa">Addis Ababa</option>
                         <option value="adama">Adama</option>
                         <option value="hawassa">Hawassa</option>
@@ -93,7 +94,6 @@
                 </p>
             </fieldset>
 
-            <!-- Radio Group -->
             <fieldset>
                 <legend>Preferred Course</legend>
 
@@ -110,11 +110,11 @@
                 <label for="python">Python</label>
             </fieldset>
 
-            <!-- Checkboxes -->
             <fieldset>
                 <legend>Preferences and Agreement</legend>
 
                 <input type="checkbox" id="newsletter" name="newsletter">
+
                 <label for="newsletter">
                     Receive training updates and newsletters
                 </label>
@@ -122,6 +122,7 @@
                 <br><br>
 
                 <input type="checkbox" id="agreement" name="agreement" required>
+
                 <label for="agreement">
                     I agree to the terms and conditions
                 </label>
@@ -136,7 +137,6 @@
 
         <hr>
 
-        <!-- Search Form -->
         <section>
             <h2>Search Courses</h2>
 
@@ -144,7 +144,9 @@
 
                 <label for="search">
                     Search for a Course:
-                </label><br>
+                </label>
+
+                <br>
 
                 <input type="text" id="search" name="search">
 
@@ -155,10 +157,17 @@
             </form>
         </section>
 
+        <!-- Decorative image -->
+        <img src="./images/decorative-line.webp" alt="">
+
     </main>
 
     <footer>
         <p>&copy; 2026 AR Training Center</p>
+
+        <p>
+            <a href="#top" aria-label="Back to top">↑</a>
+        </p>
     </footer>
 
 </body>
