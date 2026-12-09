@@ -1,57 +1,86 @@
-/* 1. HEX color for menu cards */
-.menu-card {
-    background-color: #ffffff;
+/* Navigation links */
+.nav__link {
+    color: var(--color-bg);
+    background-color: var(--color-primary);
+
+    padding: var(--space-sm) var(--space-md);
+
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+
+    border-radius: var(--radius-md);
 }
 
-/* 2. RGB color for card borders */
-.menu-card {
-    border: 2px solid rgb(180, 120, 80);
-}
-
-/* 3. HSL color for hero section */
-.hero {
-    background-color: hsl(30, 60%, 85%);
-}
-
-/* 4. Keyword color for navigation text */
-.nav-link {
-    color: white;
-    background-color: brown;
-    padding: 0.6em 1em;
-}
-
-/* Font size using rem */
-.menu-card h2 {
-    font-size: 1.5rem;
-}
-
-/* Hero banner */
+/* Hero section */
 .hero {
     height: 200px;
+
+    background-color: var(--color-accent);
     background-image: url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1200");
+
     background-size: cover;
     background-position: center;
+
+    color: var(--color-bg);
+    text-align: center;
+
+    padding: var(--space-md);
 }
 
-/* Circular avatar */
+/* Avatar */
 .avatar {
     width: 80px;
     height: 80px;
-    background-color: chocolate;
+
+    background-color: var(--color-accent);
+
     border-radius: 50%;
+
+    margin: var(--space-md) auto;
 }
 
-/* Rounded menu cards and shadows */
-.menu-card {
-    border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+/* Profile section */
+.profile {
+    text-align: center;
 }
 
 /* Specials section */
 .specials {
     height: 120px;
-    border: 2px solid brown;
+
+    border: 2px solid var(--color-primary);
+
     overflow: auto;
-    padding: 10px;
-    margin: 20px;
+
+    padding: var(--space-sm);
+    margin: var(--space-md);
+
+    border-radius: var(--radius-md);
+}
+
+/* Menu cards */
+.card {
+    background-color: var(--color-bg);
+
+    border: 2px solid var(--color-accent);
+
+    border-radius: var(--radius-md);
+
+    padding: var(--space-md);
+    margin: var(--space-md);
+
+    box-shadow: 0 4px 10px var(--color-text);
+}
+
+/* Featured card */
+.card--featured {
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+}
+
+/* Footer */
+.footer {
+    background-color: var(--color-primary);
+    color: var(--color-bg);
 }

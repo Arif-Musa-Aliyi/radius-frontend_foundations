@@ -1,0 +1,11 @@
+:root {
+    --color-primary: brown;
+    --color-accent: rgb(180, 120, 80);
+    --color-text: #333;
+    --color-bg: #fff;
+
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+
+    --radius-md: 12px;
+}

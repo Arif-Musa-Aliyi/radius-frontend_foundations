@@ -4,68 +4,100 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brew Corner Café</title>
 
-    <!-- Connect CSS file -->
+    <title>Brew Corner Cafe</title>
+
+    <!-- Google Font: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS files -->
+    <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/components.css">
 </head>
 
 <body>
 
-    <!-- Header section -->
-    <header class="site-header">
+    <!-- Header -->
+    <header class="header">
 
-        <nav class="site-nav">
-            <a href="#home" class="nav-link">Home</a>
-            <a href="#menu" class="nav-link">Menu</a>
-            <a href="#contact" class="nav-link">Contact</a>
+        <h1 class="header__title">Welcome to Brew Corner Cafe</h1>
+
+        <nav class="nav">
+            <a href="#home" class="nav__link">Home</a>
+            <a href="#menu" class="nav__link">Menu</a>
+            <a href="#contact" class="nav__link">Contact</a>
         </nav>
 
     </header>
 
     <!-- Main content -->
-    <main id="home">
+    <main>
 
-        <h1 id="welcome">Welcome to Brew Corner Café</h1>
-        <div class="hero"></div>
+        <!-- Hero section -->
+        <section class="hero">
+            <h2>Fresh Coffee, Happy Moments</h2>
+            <p>Enjoy the best coffee in town.</p>
+        </section>
 
-        <!-- First menu card -->
-        <div class="menu-card">
-            <h2>Espresso Coffee</h2>
-            <p>Enjoy our rich and delicious espresso coffee.</p>
-        </div>
-
-        <!-- Second menu card -->
-        <div class="menu-card">
-
+        <!-- Avatar -->
+        <section class="profile">
             <div class="avatar"></div>
+        </section>
 
-            <h2>Espresso Coffee</h2>
+        <!-- Daily specials -->
+        <section class="specials">
+            <h2>Daily Specials</h2>
 
-            <p>Enjoy our rich and delicious espresso coffee.</p>
+            <p>Monday - Espresso Coffee</p>
+            <p>Tuesday - Cappuccino</p>
+            <p>Wednesday - Chocolate Cake</p>
+            <p>Thursday - Fresh Latte</p>
+            <p>Friday - Special Coffee</p>
+            <p>Saturday - Coffee and Cake</p>
+            <p>Sunday - Family Coffee Special</p>
+        </section>
 
-        </div>
+        <!-- Menu section -->
+        <section class="menu" id="menu">
 
+            <h2>Our Menu</h2>
 
-        <!-- Third menu card -->
-        <div class="menu-card">
-            <h2>Chocolate Cake</h2>
-            <p>Fresh chocolate cake made with love.</p>
-        </div>
-        <div class="specials">
-            <h2>Today's Café Specials</h2>
+            <div class="card card--featured">
+                <h2 class="card__title">Espresso Coffee</h2>
+                <p>
+                    Enjoy our rich and freshly brewed espresso
+                    made from carefully selected coffee beans.
+                </p>
+            </div>
 
-            <p>Monday: Fresh Espresso Coffee at a special price.</p>
-            <p>Tuesday: Delicious Cappuccino with fresh milk.</p>
-            <p>Wednesday: Chocolate Cake and Coffee Combo.</p>
-            <p>Thursday: Enjoy our freshly brewed Latte.</p>
-            <p>Friday: Special Mocha Coffee for coffee lovers.</p>
-            <p>Saturday: Fresh pastries and Cappuccino.</p>
-            <p>Sunday: Enjoy our weekend coffee collection.</p>
-        </div>
+            <div class="card">
+                <h2 class="card__title">Cappuccino</h2>
+                <p>
+                    A delicious combination of espresso,
+                    steamed milk and creamy foam.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2 class="card__title">Chocolate Cake</h2>
+                <p>
+                    Enjoy our sweet and delicious chocolate
+                    cake with your favorite coffee.
+                </p>
+            </div>
+
+        </section>
 
     </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <p>&copy; 2026 Brew Corner Cafe. All rights reserved.</p>
+    </footer>
 
 </body>
 
