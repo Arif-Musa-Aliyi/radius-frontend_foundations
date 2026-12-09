@@ -1,0 +1,57 @@
+/* 1. HEX color for menu cards */
+.menu-card {
+    background-color: #ffffff;
+}
+
+/* 2. RGB color for card borders */
+.menu-card {
+    border: 2px solid rgb(180, 120, 80);
+}
+
+/* 3. HSL color for hero section */
+.hero {
+    background-color: hsl(30, 60%, 85%);
+}
+
+/* 4. Keyword color for navigation text */
+.nav-link {
+    color: white;
+    background-color: brown;
+    padding: 0.6em 1em;
+}
+
+/* Font size using rem */
+.menu-card h2 {
+    font-size: 1.5rem;
+}
+
+/* Hero banner */
+.hero {
+    height: 200px;
+    background-image: url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1200");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Circular avatar */
+.avatar {
+    width: 80px;
+    height: 80px;
+    background-color: chocolate;
+    border-radius: 50%;
+}
+
+/* Rounded menu cards and shadows */
+.menu-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Specials section */
+.specials {
+    height: 120px;
+    border: 2px solid brown;
+    overflow: auto;
+    padding: 10px;
+    margin: 20px;
+}
