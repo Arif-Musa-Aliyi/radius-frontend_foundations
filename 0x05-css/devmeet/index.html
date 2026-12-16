@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DevMeet 2026 - Developer Conference</title>
+    <title>DevMeet - Developer Conference</title>
 
     <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/base.css">
@@ -15,80 +15,72 @@
     <div class="page">
 
         <header class="page__header">
-            <h1>DevMeet 2026</h1>
+            <h1 class="page__title">DevMeet 2026</h1>
 
             <nav class="nav">
-                <a class="nav__link" href="#about">About</a>
+                <a class="nav__link" href="index.html">Home</a>
                 <a class="nav__link" href="#speakers">Speakers</a>
                 <a class="nav__link" href="#schedule">Schedule</a>
                 <a class="nav__link" href="register.html">Register</a>
             </nav>
         </header>
 
-        <main class="page__main">
+        <main>
 
-            <!-- Hero Section -->
-            <section class="hero">
+            <section class="hero" id="about">
                 <h2 class="hero__title">Welcome to DevMeet 2026</h2>
+
                 <p>
-                    Learn, connect and grow with the developer community.
-                    Join us for an exciting developer conference.
+                    Join developers, designers, and technology enthusiasts
+                    for a day of learning, networking, and innovation.
                 </p>
+
                 <a class="button" href="register.html">Register Now</a>
             </section>
 
-            <!-- About Section -->
-            <section id="about">
-                <h2>About DevMeet</h2>
-                <p>
-                    DevMeet is a conference where developers learn,
-                    connect and share ideas about modern technology.
-                </p>
+            <section class="section" id="speakers">
+                <h2 class="section__title">Featured Speakers</h2>
+
+                <div class="speaker-grid">
+
+                    <article class="card card--featured">
+                        <span class="card__badge">Keynote</span>
+                        <div class="avatar">JS</div>
+                        <h3 class="card__title">John Smith</h3>
+                        <p>Frontend Developer</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="avatar">AM</div>
+                        <h3 class="card__title">Anna Miller</h3>
+                        <p>UI/UX Designer</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="avatar">RK</div>
+                        <h3 class="card__title">Robert King</h3>
+                        <p>Backend Engineer</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="avatar">SL</div>
+                        <h3 class="card__title">Sarah Lee</h3>
+                        <p>Cloud Architect</p>
+                    </article>
+
+                </div>
             </section>
 
-            <!-- Speakers Section -->
-            <section id="speakers">
-                <h2>Our Speakers</h2>
-
-                <article class="card card--featured">
-                    <span class="card__badge">Keynote</span>
-                    <div class="avatar">JS</div>
-                    <h3 class="card__title">John Smith</h3>
-                    <p>Frontend Developer</p>
-                </article>
-
-                <article class="card">
-                    <div class="avatar">SJ</div>
-                    <h3 class="card__title">Sarah Johnson</h3>
-                    <p>Backend Developer</p>
-                </article>
-
-                <article class="card">
-                    <div class="avatar">DB</div>
-                    <h3 class="card__title">David Brown</h3>
-                    <p>UI/UX Designer</p>
-                </article>
-
-                <article class="card">
-                    <div class="avatar">MW</div>
-                    <h3 class="card__title">Mary Wilson</h3>
-                    <p>Software Engineer</p>
-                </article>
-            </section>
-
-            <!-- Schedule Section -->
-            <section id="schedule">
-                <h2>Event Schedule</h2>
+            <section class="section" id="schedule">
+                <h2 class="section__title">Event Schedule</h2>
 
                 <div class="schedule-wrap">
                     <table class="schedule">
-                        <caption>DevMeet Event Schedule</caption>
-
                         <thead>
                             <tr>
-                                <th scope="col">Time</th>
-                                <th scope="col">Session</th>
-                                <th scope="col">Speaker</th>
+                                <th>Time</th>
+                                <th>Session</th>
+                                <th>Speaker</th>
                             </tr>
                         </thead>
 
@@ -101,42 +93,41 @@
 
                             <tr>
                                 <td>10:00 AM</td>
-                                <td>Modern HTML</td>
-                                <td>Sarah Johnson</td>
+                                <td>Modern CSS Techniques</td>
+                                <td>Anna Miller</td>
                             </tr>
 
                             <tr>
                                 <td>11:00 AM</td>
-                                <td>CSS Fundamentals</td>
-                                <td>David Brown</td>
-                            </tr>
-
-                            <tr>
-                                <td>12:00 PM</td>
-                                <td>UI/UX Design</td>
-                                <td>Mary Wilson</td>
+                                <td>Backend Development</td>
+                                <td>Robert King</td>
                             </tr>
 
                             <tr>
                                 <td>01:00 PM</td>
-                                <td>Lunch Break</td>
-                                <td>All Attendees</td>
+                                <td>Cloud Computing</td>
+                                <td>Sarah Lee</td>
+                            </tr>
+
+                            <tr>
+                                <td>03:00 PM</td>
+                                <td>Closing Session</td>
+                                <td>All Speakers</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
             </section>
 
+            <aside class="sidebar">
+                <h2>Event Information</h2>
+                <p>Date: December 20, 2026</p>
+                <p>Location: Singapore</p>
+                <p>Join us for an exciting developer conference.</p>
+            </aside>
+
         </main>
 
-        <!-- Venue Sidebar -->
-        <aside class="page__sidebar">
-            <h2>Venue Information</h2>
-            <p>Singapore Conference Centre</p>
-            <p>Singapore</p>
-        </aside>
-
-        <!-- Footer -->
         <footer class="page__footer">
             <p>&copy; 2026 DevMeet. All rights reserved.</p>
         </footer>
