@@ -22,7 +22,6 @@
                 <a class="nav__link" href="index.html">Home</a>
                 <a class="nav__link" href="index.html#about">About</a>
                 <a class="nav__link" href="index.html#speakers">Speakers</a>
-                <a class="nav__link" href="index.html#schedule">Schedule</a>
             </nav>
         </header>
 
@@ -33,7 +32,10 @@
 
                 <form class="form">
 
-                    <label for="name">Full Name</label>
+                    <label class="form__label--required" for="name">
+                        Full Name
+                    </label>
+
                     <input
                         type="text"
                         id="name"
@@ -42,7 +44,10 @@
                         required
                     >
 
-                    <label for="email">Email Address</label>
+                    <label class="form__label--required" for="email">
+                        Email Address
+                    </label>
+
                     <input
                         type="email"
                         id="email"
@@ -52,6 +57,7 @@
                     >
 
                     <label for="ticket">Ticket Type</label>
+
                     <select id="ticket" name="ticket">
                         <option value="standard">Standard Ticket</option>
                         <option value="premium">Premium Ticket</option>

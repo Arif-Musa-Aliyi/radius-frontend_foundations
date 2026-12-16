@@ -1,10 +1,10 @@
 
-/* Universal selector and box model */
+/* Universal box sizing */
 * {
     box-sizing: border-box;
 }
 
-/* Base page styles */
+/* Basic page styling */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -47,7 +47,7 @@ h3 {
     padding: var(--space-lg);
 }
 
-/* Speaker cards */
+/* Cards */
 .card {
     padding: 20px;
     border: 1px solid #cccccc;
@@ -63,7 +63,7 @@ h3 {
     color: #666666;
 }
 
-/* Registration form */
+/* Form */
 .form {
     max-width: 500px;
     padding: 25px;

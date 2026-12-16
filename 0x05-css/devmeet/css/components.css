@@ -1,5 +1,4 @@
 
-/* Google Font */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
 /* Typography */
@@ -8,13 +7,14 @@ body {
     font-size: 1rem;
     line-height: 1.6;
     letter-spacing: 0.3px;
-    color: var(--color-text);
-    background-color: var(--color-bg);
 }
 
-/* Header styling */
+/* Header */
 .page__header {
-    background-color: #2563eb;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--color-primary);
     color: white;
     border-radius: var(--radius-md);
 }
@@ -30,9 +30,15 @@ body {
     color: white;
     text-decoration: none;
     font-weight: 500;
+    padding: 0.5em;
 }
 
-/* Hero section */
+.nav__link:hover {
+    color: #f97316;
+    text-decoration: underline;
+}
+
+/* Hero */
 .hero {
     background-color: hsl(217, 91%, 60%);
     color: white;
@@ -42,27 +48,79 @@ body {
     border-radius: var(--radius-md);
 }
 
-.hero h2 {
+.hero__title {
     font-size: 2rem;
     font-weight: 700;
 }
 
-.hero p {
-    font-size: 1.1rem;
+.hero__title::before {
+    content: "“";
+    color: var(--color-accent);
+    font-size: 2.5rem;
+    margin-right: 8px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background-color: var(--color-accent);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.button:hover {
+    background-color: #c2410c;
+    transform: translateY(-2px);
+}
+
+/* Keyboard focus */
+.nav__link:focus,
+.button:focus,
+.form input:focus,
+.form select:focus {
+    outline: 3px solid #f97316;
+    outline-offset: 4px;
 }
 
 /* Speaker cards */
 .card {
+    position: relative;
     background-color: rgb(248, 250, 252);
     border: 1px solid #e2e8f0;
     border-radius: var(--radius-md);
     padding: var(--space-lg);
+    margin: var(--space-md) 0;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
 }
 
 .card__title {
     color: var(--color-primary);
     font-size: 1.25rem;
+}
+
+/* Featured card */
+.card--featured {
+    border: 2px solid var(--color-accent);
+}
+
+/* Keynote badge */
+.card__badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: var(--color-accent);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
 }
 
 /* Speaker avatars */
@@ -76,11 +134,10 @@ body {
     align-items: center;
     justify-content: center;
     font-weight: 700;
-    font-size: 1.1rem;
     margin-bottom: var(--space-sm);
 }
 
-/* Schedule scrolling wrapper */
+/* Schedule */
 .schedule-wrap {
     max-height: 200px;
     overflow: auto;
@@ -105,22 +162,13 @@ body {
     color: white;
 }
 
-/* Buttons */
-.button {
-    display: inline-block;
-    background-color: var(--color-accent);
-    color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 8px;
-    text-decoration: none;
-    font-size: 1rem;
-    font-family: inherit;
-    cursor: pointer;
+/* Striped rows */
+.schedule tbody tr:nth-child(even) {
+    background-color: #e2e8f0;
 }
 
-.button:hover {
-    background-color: #ea580c;
+.schedule tbody tr:first-child {
+    font-weight: bold;
 }
 
 /* Registration form */
@@ -136,6 +184,13 @@ body {
     border-radius: 6px;
 }
 
+/* Required field asterisk */
+.form__label--required::after {
+    content: " *";
+    color: #dc2626;
+    font-weight: bold;
+}
+
 /* Sidebar */
 .page__sidebar {
     background-color: #f1f5f9;
@@ -145,11 +200,12 @@ body {
 /* Footer */
 .page__footer {
     color: rgb(71, 85, 105);
+    text-align: center;
 }
 
-/* Responsive typography */
+/* Responsive styling */
 @media (max-width: 600px) {
-    .hero h2 {
+    .hero__title {
         font-size: 1.5rem;
     }
 
@@ -160,11 +216,4 @@ body {
     .nav {
         gap: var(--space-sm);
     }
-}
-.nav__link {
-    padding: 0.5em;
-}
-
-.hero h2 {
-    font-size: 2rem;
 }
