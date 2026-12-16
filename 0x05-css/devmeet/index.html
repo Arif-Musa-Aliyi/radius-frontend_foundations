@@ -5,7 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevMeet - Developer Conference</title>
+
+    <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
 
@@ -18,10 +21,20 @@
                 <a class="nav__link" href="#about">About</a>
                 <a class="nav__link" href="#speakers">Speakers</a>
                 <a class="nav__link" href="#schedule">Schedule</a>
+                <a class="nav__link" href="register.html">Register</a>
             </nav>
         </header>
 
         <main class="page__main">
+
+            <section class="hero">
+                <h2>Welcome to DevMeet 2026</h2>
+                <p>
+                    Learn, connect and grow with the developer community.
+                    Join us for an exciting developer conference.
+                </p>
+                <a class="button" href="register.html">Register Now</a>
+            </section>
 
             <section id="about">
                 <h2>About DevMeet</h2>
@@ -35,21 +48,25 @@
                 <h2>Our Speakers</h2>
 
                 <article class="card">
+                    <div class="avatar">JS</div>
                     <h3 class="card__title">John Smith</h3>
                     <p>Frontend Developer</p>
                 </article>
 
                 <article class="card">
+                    <div class="avatar">SJ</div>
                     <h3 class="card__title">Sarah Johnson</h3>
                     <p>Backend Developer</p>
                 </article>
 
                 <article class="card">
+                    <div class="avatar">DB</div>
                     <h3 class="card__title">David Brown</h3>
                     <p>UI/UX Designer</p>
                 </article>
 
                 <article class="card">
+                    <div class="avatar">MW</div>
                     <h3 class="card__title">Mary Wilson</h3>
                     <p>Software Engineer</p>
                 </article>
@@ -58,35 +75,47 @@
             <section id="schedule">
                 <h2>Event Schedule</h2>
 
-                <table class="schedule">
-                    <caption>DevMeet Event Schedule</caption>
+                <div class="schedule-wrap">
+                    <table class="schedule">
+                        <caption>DevMeet Event Schedule</caption>
 
-                    <thead>
-                        <tr>
-                            <th scope="col">Time</th>
-                            <th scope="col">Session</th>
-                            <th scope="col">Speaker</th>
-                        </tr>
-                    </thead>
+                        <thead>
+                            <tr>
+                                <th scope="col">Time</th>
+                                <th scope="col">Session</th>
+                                <th scope="col">Speaker</th>
+                            </tr>
+                        </thead>
 
-                    <tbody>
-                        <tr>
-                            <td>09:00 AM</td>
-                            <td>Opening Ceremony</td>
-                            <td>John Smith</td>
-                        </tr>
-                        <tr>
-                            <td>10:00 AM</td>
-                            <td>Modern HTML</td>
-                            <td>Sarah Johnson</td>
-                        </tr>
-                        <tr>
-                            <td>11:00 AM</td>
-                            <td>CSS Fundamentals</td>
-                            <td>David Brown</td>
-                        </tr>
-                    </tbody>
-                </table>
+                        <tbody>
+                            <tr>
+                                <td>09:00 AM</td>
+                                <td>Opening Ceremony</td>
+                                <td>John Smith</td>
+                            </tr>
+                            <tr>
+                                <td>10:00 AM</td>
+                                <td>Modern HTML</td>
+                                <td>Sarah Johnson</td>
+                            </tr>
+                            <tr>
+                                <td>11:00 AM</td>
+                                <td>CSS Fundamentals</td>
+                                <td>David Brown</td>
+                            </tr>
+                            <tr>
+                                <td>12:00 PM</td>
+                                <td>UI/UX Design</td>
+                                <td>Mary Wilson</td>
+                            </tr>
+                            <tr>
+                                <td>01:00 PM</td>
+                                <td>Lunch Break</td>
+                                <td>All Attendees</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
         </main>

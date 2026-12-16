@@ -1,0 +1,170 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Typography */
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    letter-spacing: 0.3px;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+}
+
+/* Header styling */
+.page__header {
+    background-color: #2563eb;
+    color: white;
+    border-radius: var(--radius-md);
+}
+
+/* Navigation */
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+.nav__link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Hero section */
+.hero {
+    background-color: hsl(217, 91%, 60%);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin: var(--space-lg) 0;
+    border-radius: var(--radius-md);
+}
+
+.hero h2 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.1rem;
+}
+
+/* Speaker cards */
+.card {
+    background-color: rgb(248, 250, 252);
+    border: 1px solid #e2e8f0;
+    border-radius: var(--radius-md);
+    padding: var(--space-lg);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card__title {
+    color: var(--color-primary);
+    font-size: 1.25rem;
+}
+
+/* Speaker avatars */
+.avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: var(--color-accent);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: var(--space-sm);
+}
+
+/* Schedule scrolling wrapper */
+.schedule-wrap {
+    max-height: 200px;
+    overflow: auto;
+    border: 1px solid #ddd;
+    margin: var(--space-md) 0;
+}
+
+.schedule {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.schedule th,
+.schedule td {
+    padding: var(--space-md);
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.schedule th {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background-color: var(--color-accent);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #ea580c;
+}
+
+/* Registration form */
+.form {
+    background-color: rgb(248, 250, 252);
+    border-radius: var(--radius-md);
+}
+
+.form input,
+.form select {
+    font-family: inherit;
+    font-size: 1rem;
+    border-radius: 6px;
+}
+
+/* Sidebar */
+.page__sidebar {
+    background-color: #f1f5f9;
+    border-radius: var(--radius-md);
+}
+
+/* Footer */
+.page__footer {
+    color: rgb(71, 85, 105);
+}
+
+/* Responsive typography */
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+
+    .page {
+        padding: var(--space-sm);
+    }
+
+    .nav {
+        gap: var(--space-sm);
+    }
+}
+.nav__link {
+    padding: 0.5em;
+}
+
+.hero h2 {
+    font-size: 2rem;
+}
